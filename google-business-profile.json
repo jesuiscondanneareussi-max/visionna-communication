@@ -1,0 +1,58 @@
+{
+  "_note": "Données préparées pour Google Business Profile. Uniquement les informations confirmées dans le projet existant. Aucune soumission ni publication effectuée. Compléter les champs à confirmer avant création de la fiche.",
+  "nom_entreprise": "Visionna Communication",
+  "categorie_principale_proposee": "Agence de publicité (Advertising agency)",
+  "categories_secondaires_proposees": [
+    "Agence de marketing (Marketing agency)",
+    "Agence de design graphique (Graphic designer)",
+    "Producteur de vidéos (Video production service)",
+    "Développeur de sites web (Website designer)"
+  ],
+  "adresse": {
+    "ville": "Abidjan",
+    "quartier": "Cocody Angré",
+    "pays": "Côte d'Ivoire",
+    "code_pays": "CI",
+    "ligne_adresse_complete": null
+  },
+  "zone_de_service": [
+    "Abidjan",
+    "Cocody Angré",
+    "Côte d'Ivoire",
+    "International"
+  ],
+  "telephones": ["+225 01 42 76 80 52", "+225 01 70 52 32 77"],
+  "whatsapp": "+225 07 073 348 81",
+  "email": "contact.visionna.communication@gmail.com",
+  "site_internet": null,
+  "reseaux_sociaux": {
+    "instagram": "https://www.instagram.com/visionna_communication?dmpr=MWFnZ2o5N296dGk4dg==",
+    "facebook": "https://www.facebook.com/share/1EY6UUqZD2/",
+    "tiktok": "https://www.tiktok.com/@visionna.communication",
+    "linkedin": "https://www.linkedin.com/company/visionna-communication",
+    "threads": "https://www.threads.com/@visionna_communication"
+  },
+  "description_750_caracteres_max": "Visionna Communication est une agence de communication 360° basée à Abidjan, à Cocody Angré, en Côte d'Ivoire. Nous accompagnons entreprises, institutions et marques en branding, création graphique, création de sites web professionnels et 3D, community management, marketing digital, publicité digitale, production audiovisuelle et impression. Stratégie, créativité et exigence pour valoriser votre image en local et à l'international.",
+  "services_proposes": [
+    "Communication 360°",
+    "Branding et identité visuelle",
+    "Création graphique",
+    "Création de sites web professionnels",
+    "Création de sites web 3D",
+    "Community management",
+    "Gestion des réseaux sociaux",
+    "Marketing digital",
+    "Publicité digitale",
+    "Production audiovisuelle",
+    "Impression et supports physiques",
+    "Référencement naturel et géolocalisation"
+  ],
+  "champs_a_confirmer_avant_publication": [
+    "URL officielle du site (site_internet)",
+    "Adresse postale complète avec numéro de rue / repère",
+    "Coordonnées GPS exactes de Cocody Angré",
+    "Horaires d'ouverture",
+    "Catégories Google exactes disponibles dans votre pays",
+    "Numéro d'inscription au registre du commerce, le cas échéant"
+  ]
+}

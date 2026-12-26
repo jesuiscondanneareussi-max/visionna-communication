@@ -1,0 +1,29 @@
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+secrets.*
+
+# Métadonnées VCS
+.git/
+.svn/
+.hg/
+
+# Sauvegardes, journaux et dumps
+*.bak
+*.old
+*.orig
+*.save
+*.sql
+*.log
+
+# Dépendances et artefacts locaux
+node_modules/
+.DS_Store
+Thumbs.db
+security/*.local.*

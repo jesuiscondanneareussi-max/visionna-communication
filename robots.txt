@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /node_modules/
+Disallow: /tests/
+Disallow: /seo/
+Disallow: /google-business-profile.json
+Disallow: /package.json
+Disallow: /package-lock.json
+# Ligne Sitemap à générer avec le domaine officiel :
+# node seo/generate-sitemap.js --domain=https://votre-domaine-officiel
